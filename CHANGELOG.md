@@ -1,6 +1,6 @@
 ## 1.1.0
 
-- Refactor
+- Refactoring.
 
 ## 1.0.0
 
